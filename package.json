@@ -8,7 +8,7 @@
     "build": "parcel build --global instantMeiliSearch index.html"
   },
   "dependencies": {
-    "@babel/core": "7.14.0",
+    "@babel/core": "7.29.6",
     "@meilisearch/instant-meilisearch": "0.8.0",
     "parcel-bundler": "1.12.5"
   },
